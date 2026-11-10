@@ -1,0 +1,70 @@
+{
+  "name": "krishand-desktop",
+  "productName": "Invoicing System and Marketing",
+  "version": "0.1.0",
+  "description": "Invoicing System and Marketing - versi desktop (Electron + Next.js standalone + PostgreSQL embedded)",
+  "author": "Krishand",
+  "private": true,
+  "main": "main.mjs",
+  "scripts": {
+    "prepare:server": "node scripts/prepare.mjs",
+    "prepare:server:nobuild": "node scripts/prepare.mjs --skip-build",
+    "start": "electron .",
+    "dist": "node scripts/prepare.mjs && electron-builder --win --x64",
+    "dist:nobuild": "node scripts/prepare.mjs --skip-build && electron-builder --win --x64"
+  },
+  "dependencies": {
+    "embedded-postgres": "17.11.0-beta.19",
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "electron": "^38.0.0",
+    "electron-builder": "^26.0.0",
+    "esbuild": "^0.25.0"
+  },
+  "build": {
+    "appId": "id.krishand.invoicing",
+    "productName": "Invoicing System and Marketing",
+    "electronDist": "node_modules/electron/dist",
+    "asar": false,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.mjs",
+      "loading.html",
+      "icon.ico",
+      "icon.png",
+      "package.json",
+      "node_modules/**/*"
+    ],
+    "afterPack": "./scripts/after-pack.cjs",
+    "extraResources": [
+      {
+        "from": "build/init.sql",
+        "to": "init.sql"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "shortcutName": "Invoicing System and Marketing",
+      "installerIcon": "icon.ico",
+      "uninstallerIcon": "icon.ico",
+      "installerHeaderIcon": "icon.ico"
+    }
+  },
+  "allowScripts": {
+    "electron@38.8.6": true,
+    "esbuild@0.25.12": true,
+    "electron-winstaller@5.4.0": true,
+    "@embedded-postgres/windows-x64@17.11.0-beta.19": true
+  }
+}

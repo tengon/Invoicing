@@ -1,0 +1,14 @@
+{
+  "name": "krishand-invoicing",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix desktop run dist",
+    "build:web": "npm --prefix web run build",
+    "build:desktop": "npm --prefix desktop run dist",
+    "start:web": "npm --prefix web run start",
+    "start:desktop": "npm --prefix desktop run start"
+  }
+}
+
