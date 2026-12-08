@@ -95,10 +95,10 @@ Pada layar login, masukkan akun default hasil inisialisasi awal:
 
 | Field | Nilai Default |
 |---|---|
-| **Username** | `Admin` |
-| **Password** | `invoicing` |
+| **Username** | `admin` |
+| **Password** | `admin` |
 
-> **Penting:** Segera ubah password akun `Admin` atau buat akun pengguna baru melalui menu **Sistem → User & Hak Akses** setelah berhasil masuk.
+> **Penting:** Segera ubah password akun `admin` atau buat akun pengguna baru melalui menu **Sistem → User & Hak Akses** setelah berhasil masuk.
 
 ### 3.2 Tampilan Dashboard Operasional
 
@@ -283,7 +283,7 @@ Fitur migrasi khusus bagi perusahaan yang sebelumnya menggunakan sistem invoicin
 
 | Kendala | Penyebab Umum | Solusi |
 |---|---|---|
-| **Tidak bisa login setelah instalasi baru** | Memasukkan password `admin` padahal password seed adalah `invoicing`. | Gunakan Username **`Admin`** dan Password **`invoicing`**. |
+| **Tidak bisa login setelah instalasi baru** | Username/password tidak sesuai atau Caps Lock aktif (username bersifat *case-sensitive*). | Pastikan memasukkan Username **`admin`** dan Password **`admin`** (huruf kecil semua). |
 | **Aplikasi desktop gagal start / database error** | Port `54329` terpakai atau folder `pgdata` corrupt. | Cek file log di `%APPDATA%\Invoicing System and Marketing\app.log` untuk melihat pesan error detail. |
 | **Error `DATABASE_URL not found` (Mode Web)** | File `web/.env` belum dibuat atau server belum direstart. | Buat file `web/.env` berisi `DATABASE_URL` & `JWT_SECRET`, lalu restart `npm run dev`. |
 | **Gagal cetak / pop-up tidak muncul** | Pemblokir pop-up aktif di browser (Mode Web). | Izinkan pop-up untuk `localhost` di pengaturan browser Anda. |

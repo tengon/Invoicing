@@ -7,7 +7,7 @@ dengan **PostgreSQL 17 embedded** (tanpa Docker / tanpa instal Postgres terpisah
 
 1. Electron menjalankan PostgreSQL lokal (port `54329`, hanya `127.0.0.1`).
 2. Peluncuran pertama: `initdb` → buat DB `ias` → jalankan `init.sql` (dari `schema.prisma`) → jalankan seed
-   (user `Admin` / `invoicing`).
+   (user `admin` / `admin`).
 3. Menjalankan server Next.js standalone di port acak `127.0.0.1`, lalu membukanya di jendela aplikasi.
 4. Saat aplikasi ditutup, server dan database dihentikan dengan rapi.
 
