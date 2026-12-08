@@ -57,7 +57,7 @@ export default async function PrintSalesOrderPage({
       >
         <div>
           <h1 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#0f172a' }}>
-            {perusahaan?.namaPerusahaan || 'PT KRISHAND INDONESIA'}
+            {perusahaan?.namaPerusahaan || 'PT Tengon Corp INDONESIA'}
           </h1>
           <div style={{ fontSize: '0.825rem', color: '#475569', maxWidth: '380px', marginTop: '0.25rem' }}>
             {perusahaan?.alamat}
@@ -231,7 +231,7 @@ export default async function PrintSalesOrderPage({
         </div>
       </div>
 
-      {/* Tanda Tangan Standard Krishand */}
+      {/* Tanda Tangan Standard Tengon Corp */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem', textAlign: 'center', marginTop: '2rem' }}>
         <div>
           <div style={{ fontSize: '0.8rem', color: '#64748b', marginBottom: '4rem' }}>Diterima Oleh (Customer):</div>

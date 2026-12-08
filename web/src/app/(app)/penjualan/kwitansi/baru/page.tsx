@@ -22,21 +22,21 @@ export default async function BaruKwitansiPage({
     db.preferensi.findFirst(),
     invoiceId
       ? db.invoice.findUnique({
-          where: { id: Number(invoiceId) },
-          select: {
-            id: true,
-            noInvoice: true,
-            kodePelanggan: true,
-            total: true,
-            akumBayar: true,
-          },
-        })
+        where: { id: Number(invoiceId) },
+        select: {
+          id: true,
+          noInvoice: true,
+          kodePelanggan: true,
+          total: true,
+          akumBayar: true,
+        },
+      })
       : null,
   ]);
 
   const defaultFooter =
     pref?.footerKwitansiPpn ||
-    'Pembayaran dianggap sah bila bilyet giro/cek telah kliring di rekening kami: Bank BCA Cab. Sudirman No Rekening: 039-0123456 a.n. PT Krishand Indonesia';
+    'Pembayaran dianggap sah bila bilyet giro/cek telah kliring di rekening kami: Bank BCA Cab. Sudirman No Rekening: 039-0123456 a.n. PT Jtengon Indonesia';
 
   return (
     <div>
@@ -59,11 +59,11 @@ export default async function BaruKwitansiPage({
         preselectedInvoice={
           preselectedInvoice
             ? {
-                id: preselectedInvoice.id,
-                noInvoice: preselectedInvoice.noInvoice,
-                kodePelanggan: preselectedInvoice.kodePelanggan,
-                sisaTagihan: Math.max(0, Number(preselectedInvoice.total) - Number(preselectedInvoice.akumBayar)),
-              }
+              id: preselectedInvoice.id,
+              noInvoice: preselectedInvoice.noInvoice,
+              kodePelanggan: preselectedInvoice.kodePelanggan,
+              sisaTagihan: Math.max(0, Number(preselectedInvoice.total) - Number(preselectedInvoice.akumBayar)),
+            }
             : null
         }
       />

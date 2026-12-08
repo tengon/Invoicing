@@ -58,7 +58,7 @@ export default async function PrintInvoicePage({
       >
         <div>
           <h1 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#0f172a' }}>
-            {perusahaan?.namaPerusahaan || 'PT KRISHAND INDONESIA'}
+            {perusahaan?.namaPerusahaan || 'PT Tengon Corp INDONESIA'}
           </h1>
           <div style={{ fontSize: '0.85rem', color: '#475569', marginTop: '0.2rem' }}>
             {perusahaan?.alamat} {perusahaan?.kota} {perusahaan?.kodePos}

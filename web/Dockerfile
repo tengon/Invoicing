@@ -42,4 +42,5 @@ EXPOSE 3000
 ENV PORT=3000
 ENV HOSTNAME="0.0.0.0"
 
-CMD ["npm", "start"]
+# Sync DB schema (no migrations folder -> db push), seed (idempotent upserts), then start
+CMD ["sh", "-c", "npx prisma db push --skip-generate && npx prisma db seed && npm start"]

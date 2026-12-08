@@ -127,7 +127,7 @@ export default function LoginPage() {
                 name="password"
                 type="password"
                 required
-                defaultValue="krishand"
+                defaultValue="admin"
                 placeholder="Masukkan password"
                 className="form-input"
                 style={{ paddingLeft: '2.5rem' }}
@@ -170,7 +170,7 @@ export default function LoginPage() {
           fontSize: '0.775rem',
           color: 'var(--text-muted)',
         }}>
-          Default login: <strong>Admin</strong> / <strong>krishand</strong>
+          Default login: <strong>Admin</strong> / <strong>admin</strong>
         </div>
       </div>
     </div>

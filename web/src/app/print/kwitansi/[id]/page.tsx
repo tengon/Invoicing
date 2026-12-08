@@ -62,7 +62,7 @@ export default async function PrintKwitansiPage({
         >
           <div>
             <h1 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#0f172a' }}>
-              {perusahaan?.namaPerusahaan || 'PT KRISHAND INDONESIA'}
+              {perusahaan?.namaPerusahaan || 'PT Tengon Corp INDONESIA'}
             </h1>
             <div style={{ fontSize: '0.8rem', color: '#475569', maxWidth: '380px', marginTop: '0.2rem' }}>
               {perusahaan?.alamat}

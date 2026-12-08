@@ -57,7 +57,7 @@ export default async function PrintSuratJalanPage({
       >
         <div>
           <h1 style={{ fontSize: '1.35rem', fontWeight: 800, color: '#0f172a' }}>
-            {perusahaan?.namaPerusahaan || 'PT KRISHAND INDONESIA'}
+            {perusahaan?.namaPerusahaan || 'PT Tengon Corp INDONESIA'}
           </h1>
           <div style={{ fontSize: '0.825rem', color: '#475569', maxWidth: '380px', marginTop: '0.25rem' }}>
             {perusahaan?.alamat}
@@ -163,7 +163,7 @@ export default async function PrintSuratJalanPage({
         </div>
       )}
 
-      {/* Tanda Tangan 4 Kolom Standard Logistik Krishand */}
+      {/* Tanda Tangan 4 Kolom Standard Logistik Tengon Corp */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1rem', textAlign: 'center', marginTop: '2.5rem' }}>
         <div>
           <div style={{ fontSize: '0.8rem', color: '#64748b', marginBottom: '4rem' }}>Tanda Terima (Customer):</div>

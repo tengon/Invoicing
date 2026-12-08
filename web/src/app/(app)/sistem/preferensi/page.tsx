@@ -82,7 +82,7 @@ export default async function PreferensiPage() {
               name="ketBayarInvoicePpn"
               rows={3}
               defaultValue={pref?.ketBayarInvoicePpn || ''}
-              placeholder="Misal: Pembayaran mohon ditransfer ke Rek BCA 123-456-7890 a/n PT Krishand"
+              placeholder="Misal: Pembayaran mohon ditransfer ke Rek BCA 123-456-7890 a/n PT Tengon Corp"
               className="form-textarea"
             />
           </div>

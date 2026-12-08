@@ -3,10 +3,10 @@ import type { NextRequest } from 'next/server';
 import { jwtVerify } from 'jose';
 
 const JWT_SECRET = new TextEncoder().encode(
-  process.env.JWT_SECRET || 'krishand_invoicing_default_secret_key_change_in_production'
+  process.env.JWT_SECRET || 'invoicing_invoicing_default_secret_key_change_in_production'
 );
 
-const COOKIE_NAME = 'krishand_session';
+const COOKIE_NAME = 'invoicing_session';
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;

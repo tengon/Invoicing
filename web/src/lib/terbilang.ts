@@ -1,6 +1,6 @@
 /**
  * Fungsi konversi angka menjadi kata-kata terbilang bahasa Indonesia
- * Sesuai format standar Krishand Invoicing & perpajakan Indonesia
+ * Sesuai format standar  Invoicing & perpajakan Indonesia
  */
 export function terbilang(n: number | bigint | string): string {
   const num = typeof n === 'bigint' ? Number(n) : typeof n === 'string' ? Math.round(Number(n)) : Math.round(n);

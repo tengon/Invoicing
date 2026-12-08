@@ -42,7 +42,7 @@ function log(...args) {
 // ---------------------------------------------------------------- konfigurasi
 function loadConfig() {
   // Jika data lama dari nama aplikasi sebelumnya masih ada dan belum dipindah, salin otomatis.
-  const oldDir = path.join(app.getPath('appData'), 'Krishand Invoicing');
+  const oldDir = path.join(app.getPath('appData'), ' Invoicing');
   if (!fs.existsSync(CONFIG_FILE) && fs.existsSync(path.join(oldDir, 'config.json'))) {
     try {
       fs.cpSync(oldDir, USER_DIR, { recursive: true, force: false });
@@ -72,7 +72,7 @@ function setStatus(text) {
   if (mainWindow && !mainWindow.isDestroyed()) {
     mainWindow.webContents
       .executeJavaScript(`document.getElementById('status') && (document.getElementById('status').textContent = ${JSON.stringify(text)})`)
-      .catch(() => {});
+      .catch(() => { });
   }
 }
 
@@ -127,7 +127,7 @@ async function startDatabase(cfg) {
   if (firstRun && fs.existsSync(PG_DIR)) {
     // Jika pgdata ada tetapi PG_VERSION tidak ada (mis. gagal init / gagal salin sebelumnya),
     // coba pulihkan dari folder lama bila ada, atau kosongkan agar initdb tidak gagal.
-    const oldPgDir = path.join(app.getPath('appData'), 'Krishand Invoicing', 'pgdata');
+    const oldPgDir = path.join(app.getPath('appData'), ' Invoicing', 'pgdata');
     fs.rmSync(PG_DIR, { recursive: true, force: true });
     if (fs.existsSync(path.join(oldPgDir, 'PG_VERSION'))) {
       try {

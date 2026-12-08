@@ -8,7 +8,7 @@ async function main() {
 
   // 1. Password hash untuk user default
   const salt = await bcrypt.genSalt(10);
-  const passwordHash = await bcrypt.hash('krishand', salt);
+  const passwordHash = await bcrypt.hash('invoicing', salt);
 
   const admin = await prisma.user.upsert({
     where: { username: 'Admin' },

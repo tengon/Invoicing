@@ -1,7 +1,7 @@
 services:
   db:
     image: postgres:17-alpine
-    container_name: krishand_db
+    container_name: invoicing_db
     restart: always
     environment:
       POSTGRES_USER: ias
@@ -12,7 +12,7 @@ services:
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ias -d ias"]
+      test: [ "CMD-SHELL", "pg_isready -U ias -d ias" ]
       interval: 5s
       timeout: 5s
       retries: 5
@@ -21,11 +21,11 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: krishand_app
+    container_name: invoicing_app
     restart: always
     environment:
       DATABASE_URL: "postgresql://ias:ias2026@db:5432/ias?schema=public"
-      JWT_SECRET: "krishand_super_secret_jwt_key_2026_production"
+      JWT_SECRET: "invoicing_super_secret_jwt_key_2026_production"
       PORT: 3000
     ports:
       - "3000:3000"

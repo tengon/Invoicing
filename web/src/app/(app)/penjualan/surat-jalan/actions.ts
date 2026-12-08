@@ -134,7 +134,7 @@ export async function createSuratJalanAction(input: CreateSjInput) {
 }
 
 /**
- * Fitur Auto Create Invoice dari Surat Jalan (sesuai Krishand Invoicing)
+ * Fitur Auto Create Invoice dari Surat Jalan (sesuai  Invoicing)
  */
 export async function autoCreateInvoiceFromSjAction(sjId: number) {
   const user = await getCurrentUser();

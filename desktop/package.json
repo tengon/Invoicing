@@ -1,9 +1,9 @@
 {
-  "name": "krishand-desktop",
+  "name": "invoicing-desktop",
   "productName": "Invoicing System and Marketing",
   "version": "0.1.0",
   "description": "Invoicing System and Marketing - versi desktop (Electron + Next.js standalone + PostgreSQL embedded)",
-  "author": "Krishand",
+  "author": "JTengon",
   "private": true,
   "main": "main.mjs",
   "scripts": {
@@ -23,7 +23,7 @@
     "esbuild": "^0.25.0"
   },
   "build": {
-    "appId": "id.krishand.invoicing",
+    "appId": "id.JTengon.invoicing",
     "productName": "Invoicing System and Marketing",
     "electronDist": "node_modules/electron/dist",
     "asar": false,
